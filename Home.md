@@ -9,6 +9,8 @@ The project is created exclusively for the use of sensors connected to a RF24 ne
 
 The sensors presented here are analogue in nature which allows a generic approach.
 
+
+
 # Library’s used
 The library's used are based on the tmrh20 libraries from https://github.com/TMRh20/RF24 and http://tmrh20.github.io/RF24/index.html
 For general documentation http://tmrh20.github.io  
