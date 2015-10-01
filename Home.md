@@ -1,5 +1,11 @@
 # Welcome to the SensorRF24 wiki!
 
+[Wiki Home](https://github.com/rickii/SensorRF24/wiki)
+
+[connecting the sensor network to the internet web server.](https://github.com/rickii/SensorRF24/wiki/Connecting-the-sensor-network-to-the-internet-web-server)
+
+[Troubleshooting, Problems and possible improvements](https://github.com/rickii/SensorRF24/wiki/Troubleshooting,-Problems-and-possible-improvements)
+
 # Introduction
 
 This wiki describes the various setups in the use of the nRF24 module for both the Arduino and The Raspberry Pi.This project is based on the library's and examples at tmrh20. see http://tmrh20.github.io
