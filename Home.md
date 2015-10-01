@@ -1,15 +1,27 @@
 # Welcome to the SensorRF24 wiki!
 
+# Introduction
 
 This wiki describes the various setups in the use of the nRF24 module for both the Arduino and The Raspberry Pi.This project is based on the library's and examples at tmrh20. see http://tmrh20.github.io
 
-This documentation is specific to these projects at this repository and is complimentary to the documentation found on the tmrh20 site. Some of the documentation on the tmrh20 site appears here and is presented as a convenience. 
+The audience for this wiki is aimed at the intermediate to advance designer as there is quite a bit of assumed knowledge of hardware, networks and web design. It doesn't provide intricate descritptions of the setups but aims to have enough information to successfully replicate this system.
 
-The project is created exclusively for the use of sensors connected to a RF24 network so that the data is transmitted back to a base.
+This documentation is specific to these projects at this repository and is complimentary to the documentation found on the tmrh20 site. Some of the documentation on the tmrh20 site appears here and is presented as a convenience for the reader. 
 
-The sensors presented here are analogue in nature which allows a generic approach.
+The project is created exclusively for the use of sensors connected to a RF24 network so that the data is transmitted back to a base which is then processed.
 
+The sensors presented here are analogue in nature which allows a generic approach. Serial type sensors is possible however each of these sensors require a specific approach to the code and is beyond the scope of this project. This approach also helps to isolate the methods so as to focus on the target goal of the system.
 
+# overview of the system.
+
+As mentioned, he system is specific in nature apart from the analogue sensors although the connections described are the same.
+
+The RPi is used as a "base station" for the arduino micros which processes the sensor data. The sensor data is produced by the Arduino for the selected sensor. The RPi and the Arduino are networked wirelessly together via the nRF24 radio module. The networking software used is described in the following descriptions but is basically an ethernet TCIP connection that requires OSI layers which is made up from the libraries described below.
+
+The RPi also connects to the internet to transport the data to a web server which it can then be displayed from anywhere using your web browser.
+To achieve the connections, the RPi runs the gateway software and a node script which retives data and then posts it to the web.   
+
+![](https://github.com/rickii/SensorRF24/blob/master/Overview.png)
 
 # Library’s used
 The library's used are based on the tmrh20 libraries from https://github.com/TMRh20/RF24 and http://tmrh20.github.io/RF24/index.html
@@ -19,7 +31,7 @@ Base library for the nRF24
 ##  RF24Network: 
 OSI Network Layer for multi-device communication. Create a home sensor network.
 ##  RF24Mesh: 
-Dynamic Mesh Layer for RF24Network
+Dynamic Mesh Layer for RF24Network. Allows redunancy.
 ##  RF24Ethernet: 
 TCP/IP Radio Mesh Networking (shares Arduino Ethernet API)
 
