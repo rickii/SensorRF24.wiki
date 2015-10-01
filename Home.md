@@ -3,7 +3,7 @@
 
 This wiki describes the various setups in the use of the nRF24 module for both the Arduino and The Raspberry Pi.This project is based on the library's and examples at tmrh20. see http://tmrh20.github.io
 
-This documentation is specific to these projects at this repositry and is complimentory to the documentation found on the tmrh20 site. Some of the documentation on the tmrh20 site appears here and is presented as a convienience. 
+This documentation is specific to these projects at this repository and is complimentary to the documentation found on the tmrh20 site. Some of the documentation on the tmrh20 site appears here and is presented as a convenience. 
 
 The project is created exclusively for the use of sensors connected to a RF24 network so that the data is transmitted back to a base.
 
@@ -116,6 +116,8 @@ On the Raspberry Pi, a companion program, RF24Gateway must be installed along wi
     Raspberry Pi defaults to the master node (00) using RF24Mesh. Secondary Raspberry pi nodes need to specify their RF24Network address or RF24Mesh nodeID.
 
 ##Arduino
+
+![](https://github.com/rickii/SensorRF24/blob/master/TempSensor1_bb.jpg)
 
     For Arduino devices, the RF24, RF24Network and RF24Ethernet libraries need to be installed ( see http://tmrh20.github.io )
     Open the included Getting_Started_SimpleServer or Getting_Started_SimpleClient example
