@@ -1,5 +1,32 @@
 # Welcome to the SensorRF24 wiki!
 
+##Home   
+##Introduction
+##What is the project
+##Why was it done
+##What does it do
+##What was used and what was developed
+
+Getting started
+
+               Hardware – connections, what is needed, diagrams
+
+               RF24 libraries- install on arduino ide and on pi
+
+               Developed software- installing, configuring
+
+Demonstration
+
+               The end to end product- screenshots of thingspeak etc.
+
+Troubleshooting
+
+Further information
+
+               Ideas for sleeping nodes
+
+               Battery life?
+
 [Wiki Home](https://github.com/rickii/SensorRF24/wiki)
 
 [connecting the sensor network to the internet web server.](https://github.com/rickii/SensorRF24/wiki/Connecting-the-sensor-network-to-the-internet-web-server)
