@@ -33,6 +33,9 @@ Further information
 
 [Troubleshooting, Problems and possible improvements](https://github.com/rickii/SensorRF24/wiki/Troubleshooting,-Problems-and-possible-improvements)
 
+# What is the project
+The aim of this project is to assess the possibilities and the performance of the nRF24 in terms of sending and receiving data from a range of sensors that maybe useful in and agricultural setting. 
+
 # Introduction
 
 This wiki describes the various setups in the use of the nRF24 module for both the Arduino and The Raspberry Pi.This project is based on the library's and examples at tmrh20. see http://tmrh20.github.io
