@@ -13,7 +13,7 @@ This hardware used in this project is:
 - 1x Raspberry Pi 2 Model B+
 - 2x Arduino Micro
 - 3x nRF24L01+ 2.4Ghz Wireless Modules
-- Min 1x MCP9701 TO-92 Temperature Sensor
+- 1x MCP9701 TO-92 Temperature Sensor
 
 The Raspberry Pi is used as a master node and is connected to one nRF24 module. The Arduino Micro's are the remote sensor nodes and each is connected to a nRF24 module and a temperature sensor.
 
@@ -25,17 +25,19 @@ The Raspberry Pi is used as a master node and is connected to one nRF24 module. 
 
 
 <a name='RaspberryPi'/>
-# Raspberry Pi
+# Raspberry Pi Setup
 
 <a href="images/Raspberry.png">[[images/Raspberry.png]]</a>
 
-1. Ensure that the SPI is enabled, and loads the kernel module on boot:   
-    sudo raspi-config  
-    
-2. Do an upgrade and update of your Pi details can be found on the web
+The assumption is that the Raspberry Pi is running the latest version of the Raspbian OS with the latest updates.
 
+The latest updates for Raspbian can be installed by:
 
+```
+	sudo apt-get update
+	sudo apt-get upgrade
+```
 <a name='Sensors'/>
 # Sensors
 
-Sensors used are:
+The datasheet for the MCP9701 temperature sensor is available at: http://ww1.microchip.com/downloads/en/DeviceDoc/20001942F.pdf

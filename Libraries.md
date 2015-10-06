@@ -24,7 +24,10 @@ The set of libraries needed are:
 - RF24 Ethernet
 - RF24 Gateway
 
+Detailed information for each of these libraries along with getting started examples is available at: http://tmrh20.github.io/RF24/index.html
+
 The developer of these libraries has provided a script to install and compile all the necessary libraries on the Raspberry Pi. 
+
 The installer will prompt to install each of the libraries and build a RF24Gateway example, all the libraries are needed, the RF24Gateway example is not needed for this project however allow the script to build it as it can be used for troubleshooting.
 
 On the Raspberry Pi:
@@ -55,10 +58,15 @@ The curl library can be installed using the APT package tool.
 
 	apt-get install libcurl4-openssl-dev
 
+
 <a name='Arduino'/>
 #### Arduino	
 The libraries needed for the arduino are the RF24 libraries.
-They need to be downloaded, unzipped and placed into the Arduino IDE libraries folder. Refer to the instructions from Arduino for manual installing libraries available here: https://www.arduino.cc/en/Guide/Libraries#toc5
+
+They need to be downloaded, unzipped and placed into the Arduino IDE libraries folder. 
+
+Refer to the instructions from Arduino for manual installing libraries available here: https://www.arduino.cc/en/Guide/Libraries#toc5
+
 You should rename the unzipped folder to remove the *-master* from the name.
 
 - [RF24 Core](https://github.com/TMRh20/RF24/archive/master.zip)
