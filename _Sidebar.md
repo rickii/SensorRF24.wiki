@@ -1,7 +1,7 @@
 **Introduction**
 
-* [[What is this project?]]
-* [[Why was it developed?]]
+* [[What is this project?|What]]
+* [[Why was it developed?|Why]]
 
 **Getting Started**
 
@@ -15,10 +15,10 @@
 
 **Troubleshooting**
 
-* [[Troubleshooting Steps]]
+* [[Troubleshooting Steps|Troubleshooting]]
 
 **Further Information**
 
 * [[Sleeping Nodes]]
-* [[Other Sensors]
-* [[Possible Improvements]]
+* [[Other Sensors]]
+* [[Possible Improvements|Improvements]]
