@@ -1,4 +1,4 @@
-## Contents
+# Contents
 
 1. <a href="#Background">Background</a>
 1. <a href="#Arduino">Arduino</a>
@@ -6,7 +6,7 @@
 1. <a href="#Sensors">Sensors</a>
 
 <a name='Background'/>
-## Background
+# Background
 
 This is the background info about the hardware used.
 
@@ -23,13 +23,13 @@ The list of hardware are required as a minimum
 See the System overview diagram of how the hardware is assembled.
 
 <a name='Arduino'/>
-## Arduino
+# Arduino
 
 <a href="images/TempSensor1_bb.jpg">[[images/TempSensor1_bb.jpg]]</a>
 
 
 <a name='RaspberryPi'/>
-## Raspberry Pi
+# Raspberry Pi
 
 <a href="images/PI_nRF24_bb.jpg">[[images/PI_nRF24_bb.jpg]]</a>
 
@@ -40,6 +40,6 @@ See the System overview diagram of how the hardware is assembled.
 
 
 <a name='Sensors'/>
-## Sensors
+# Sensors
 
 Sensors used are:

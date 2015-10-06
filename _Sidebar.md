@@ -1,3 +1,5 @@
+[[Home]]
+
 **Introduction**
 
 * [[What is this project?|What]]
@@ -19,6 +21,6 @@
 
 **Further Information**
 
+* [[Possible Improvements|Improvements]]
 * [[Sleeping Nodes]]
 * [[Other Sensors]]
-* [[Possible Improvements|Improvements]]

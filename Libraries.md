@@ -2,15 +2,19 @@
 
 1. <a href="#Background">Background</a>
 1. <a href="#Downloading">Downloading and Installing</a>
+	1. <a href="#Raspberry">Raspberry Pi</a>
+	1. <a href="#Arduino">Arduino</a>
 
 <a name='Background'/>
-## Background
+### Background
 
 This is the background info about the libraries needed.
 
 <a name='Downloading'/>
-## Downloading and Installing
+### Downloading and Installing
 
+<a name='Raspberry'/>
+#### Raspberry Pi
 For Arduino devices, the RF24, RF24Network and RF24Ethernet libraries need to be installed ( see http://tmrh20.github.io )
     Open the included Getting_Started_SimpleServer or Getting_Started_SimpleClient example
     Configure your chosen CE and CS pins for the radio connection.
@@ -19,7 +23,8 @@ For Arduino devices, the RF24, RF24Network and RF24Ethernet libraries need to be
     Connect into your nodes web-server at http://ip-of-your-node:1000 from the RPi or configure the client sketch to connect to a server running on the Raspberry Pi. Note: To minimize memory usage on Arduino, edit RF24Network_config.h with a text editor, and uncomment #define DISABLE_USER_PAYLOADS. This will disable standard RF24Network messages, and only allow external data, such as TCP/IP information.
 
 	
-	
+<a name='Arduino'/>
+#### Arduino	
 On the Raspberry Pi, a companion program, RF24Gateway must be installed along with the RF24 and RF24Network libraries
 
     wget http://tmrh20.github.io/RF24Installer/RPi/install.sh  
