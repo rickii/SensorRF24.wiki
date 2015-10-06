@@ -1,0 +1,6 @@
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/NetworkTopology-FullyConnected.png" alt="Mesh Icon" />
+
+**RF24Sensor is a project to demonstrate the possibilities of creating a mesh sensor netwrok using 
+RF24 wireleess modules.**
+
+Welcome to the RF24Sensor wiki. Please choose your topic from the sidebar on the right.
