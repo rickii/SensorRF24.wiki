@@ -8,35 +8,53 @@
 <a name='Background'/>
 ### Background
 
-This is the background info about the libraries needed.
+This project makes use of a number of other open source projects. A group of libraries know as *RF24* is used to provide the mesh network functionality for the nRF24 modules. Node.js and related plugins are used to provide a lightweight HTTP server. Curl is used by the master_node program to POST data to the lightweight HTTP server.
 
 <a name='Downloading'/>
 ### Downloading and Installing
 
 <a name='Raspberry'/>
 #### Raspberry Pi
-For Arduino devices, the RF24, RF24Network and RF24Ethernet libraries need to be installed ( see http://tmrh20.github.io )
-    Open the included Getting_Started_SimpleServer or Getting_Started_SimpleClient example
-    Configure your chosen CE and CS pins for the radio connection.
-    Configure the RF24Mesh nodeID (Any unique value from 3 to 255)
-    Configure the IP address according to your preferences, (last octet must==nodeID) with the gateway set to the chosen IP of the RPi.
-    Connect into your nodes web-server at http://ip-of-your-node:1000 from the RPi or configure the client sketch to connect to a server running on the Raspberry Pi. Note: To minimize memory usage on Arduino, edit RF24Network_config.h with a text editor, and uncomment #define DISABLE_USER_PAYLOADS. This will disable standard RF24Network messages, and only allow external data, such as TCP/IP information.
 
-	
+##### RF24 Libraries
+The set of libraries needed are:
+-RF24 Core
+-RF24 Network
+-RF24 Mesh
+-RF24 Ethernet
+-RF24 Gateway
+
+The developer of these libraries has provided a script to install and compile all the necessary libraries on the Raspberry Pi. The installer will prompt to install each of the libraries and build a RF24Gateway example, all the libraries are needed, the RF24Gateway example is not needed for this project however allow the script to build it as it can be used for troubleshooting.
+On the Raspberry Pi:
+```
+1. wget http://tmrh20.github.io/RF24Installer/RPi/install.sh  
+2. chmod +x install.sh  
+3. ./install.sh 
+```
+##### node.js
+Steps for installing node.js on Raspbian are reproduced from:
+https://learn.adafruit.com/node-embedded-development/installing-node-dot-js
+
+The first step will be to add the apt.adafruit.com package repository to your Pi's /etc/apt/sources.list file. You can do this by running the following command.
+	curl -sLS https://apt.adafruit.com/add | sudo bash
+Next, we will install the latest version of node.js using apt-get.
+	sudo apt-get install node
+If everything went as expected, we can check the installed version of node.js by running node -v.  At the time of this writing, the latest stable version of node.js was v0.12.0.
+	pi@raspberrypi ~ $ node -v
+	v0.12.6
+
+##### Curl
+The curl library can be installed using the APT package tool.
+	apt-get install libcurl4-openssl-dev
+
 <a name='Arduino'/>
 #### Arduino	
-On the Raspberry Pi, a companion program, RF24Gateway must be installed along with the RF24 and RF24Network libraries
+The libraries needed for the arduino are the RF24 libraries.
+They need to be downloaded, unzipped and placed into the Arduino IDE libraries folder. Refer to the instructions from Arduino for manual installing libraries available here: https://www.arduino.cc/en/Guide/Libraries#toc5
+You should rename the unzipped folder to remove the *-master* from the name.
 
-    wget http://tmrh20.github.io/RF24Installer/RPi/install.sh  
-    chmod +x install.sh  
-    ./install.sh  
-    cd RF24Gateway/examples/ncurses 
-    make 
-    sudo ./RF24Gateway_ncurses 
-    The application will require the user to specify an IP address and Subnet Mask: 10.10.2.2 and 255.255.255.0 are the defaults with RF24Ethernet examples
-    Raspberry Pi defaults to the master node (00) using RF24Mesh. Secondary Raspberry pi nodes need to specify their RF24Network address or RF24Mesh nodeID.
-
-	
-Node js
-https://learn.adafruit.com/node-embedded-development/installing-node-dot-js
+-RF24 Core: https://github.com/TMRh20/RF24/archive/master.zip
+-RF24 Network: https://github.com/TMRh20/RF24Network/archive/master.zip
+-RF24 Mesh: https://github.com/TMRh20/RF24Mesh/archive/master.zip
+-RF24 Ethernet: https://github.com/TMRh20/RF24Ethernet/archive/master.zip
 

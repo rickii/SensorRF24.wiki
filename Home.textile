@@ -1,6 +1,4 @@
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/NetworkTopology-FullyConnected.png" alt="Mesh Icon" />
+**RF24Sensor is a project to demonstrate a *Mesh* sensor network using Nordic nRF24L01 2.4GHz radio modules.**
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/TreeNetwork.svg" alt="Tree Network Icon" />
 
-**RF24Sensor is a project to demonstrate the possibilities of creating a mesh sensor netwrok using 
-RF24 wireleess modules.**
-
-Welcome to the RF24Sensor wiki. Please choose your topic from the sidebar on the right.
+Welcome to the RF24Sensor project documentation. Please choose your topic from the sidebar on the right.
