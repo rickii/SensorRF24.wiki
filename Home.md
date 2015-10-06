@@ -3,9 +3,7 @@
 ##Home   
 ##Introduction
 ##What is the project
-##Why was it done
-##What does it do
-##What was used and what was developed
+
 
 Getting started
 
@@ -34,7 +32,13 @@ Further information
 [Troubleshooting, Problems and possible improvements](https://github.com/rickii/SensorRF24/wiki/Troubleshooting,-Problems-and-possible-improvements)
 
 # What is the project
-The aim of this project is to assess the possibilities and the performance of the nRF24 in terms of sending and receiving data from a range of sensors that maybe useful in and agricultural setting. 
+
+
+The aim of this project is to assess the possibilities and the performance of the nRF24 in terms of sending and receiving data from a range of sensors over a mesh network that maybe useful in an agricultural setting. 
+
+The nRF24 network allows the sensor data to be sent to a base for analysis, in this case, the sensor data is sent to a web page on the thinkspeak web site for display. See the links on the main project page.
+
+
 
 # Introduction
 
@@ -57,24 +61,49 @@ The RPi is used as a "base station" for the arduino micros which processes the s
 The RPi also connects to the internet to transport the data to a web server which it can then be displayed from anywhere using your web browser.
 To achieve the connections, the RPi runs the gateway software and a node script which retives data and then posts it to the web.   
 
-![](https://github.com/rickii/SensorRF24/blob/master/Overview.png)
+![System Overview](https://github.com/rickii/SensorRF24/blob/master/Overview.png)
 
-# Library’s used
+# Getting Started
+
+The system requires both hardware and software which are configured to allows a gateway to the internet for sensor data.
+
+## hardware
+
+The list of hardware are required as a minimum 
+
+1. Rasberry PI (wheezy/linux operating system)
+
+2. Arduino - UNO Micro or similar
+
+3. nRF24 modules 2x as a minimum
+
+4. sensor. In this case a generic analogue temperature sensor.
+
+See the System overview diagram of how the hardware is assembled.
+
+## sofware
+
+The sofware was developed based on the tmrh20 nRF24 libraries and examples. The examples were modified to suit our particular needs which can be accessed on the main project page. In addition to the tmrh20 software http transmission was accomplished 
+
+## Library’s used
 The library's used are based on the tmrh20 libraries from https://github.com/TMRh20/RF24 and http://tmrh20.github.io/RF24/index.html
 For general documentation http://tmrh20.github.io  
-##  RF24
+###  RF24
 Base library for the nRF24
-##  RF24Network: 
+###  RF24Network: 
 OSI Network Layer for multi-device communication. Create a home sensor network.
-##  RF24Mesh: 
+###  RF24Mesh: 
 Dynamic Mesh Layer for RF24Network. Allows redunancy.
-##  RF24Ethernet: 
+###  RF24Ethernet: 
 TCP/IP Radio Mesh Networking (shares Arduino Ethernet API)
 
     All TMRh20 Documentation Main Page at http://tmrh20.github.io/RF24/index.html
 
 
 # The Raspberry Pi
+
+![](https://github.com/rickii/SensorRF24/blob/master/PI_nRF24_bb.jpg)
+
 1. Ensure that the SPI is enabled, and loads the kernel module on boot:   
     sudo raspi-config  
     
