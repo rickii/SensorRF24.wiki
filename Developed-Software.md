@@ -200,8 +200,7 @@ Link to live view of these plugins in action:
 - https://thingspeak.com/channels/58102
 
 The plugins developed are:
-
-
+<br/>
 **Temperature Gauge**
 <a href="images/TempGauge.png">[[images/TempGauge.png]]</a>
 
