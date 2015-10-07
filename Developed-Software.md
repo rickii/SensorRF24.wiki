@@ -206,15 +206,19 @@ The plugins developed are:
 <a href="images/TempGauge.png">[[images/TempGauge.png]]</a>
 
 **Data Table to show last 10 sensor updates**
+
 <a href="images/SensorDataTable.png">[[images/SensorDataTable.png]]</a>
 
 **Location Map to show the last position of sensor latitude and longitude**
+
 <a href="images/LocationMap.png">[[images/LocationMap.png]]</a>
 
 **A map of all the nodes in the network**
+
 <a href="images/NetworkMapSmall.png">[[images/NetworkMapSmall.png]]</a>
 
 **Data Table to of the last 10 network map updates**
+
 <a href="images/NetworkTable.png">[[images/NetworkTable.png]]</a>
 
 ###Installation
