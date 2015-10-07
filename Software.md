@@ -1,10 +1,6 @@
-# Contents
-
-1. <a href="#Developed Software">Software</a>
-
-<a name='Software'/>
 # Developed Software
-This project has developed an end-to-end demonstration of a sensor network including code for the sensor nodes, code for a master node, a HTTP server for processing sensor data and uploading sensor data to a cloud service and plugins to visualize the data uploaded to the cloud service. 
+This project has developed an end-to-end demonstration of a sensor network including code for sensor nodes, code for a master node, a HTTP server for processing and uploading sensor data to a cloud service and plugins to visualize the sensor data on the cloud service. 
+
 The developed software includes code for :
 
 - [Sensor Nodes](#arduino_sketch)
@@ -16,17 +12,21 @@ The developed software includes code for :
 <a name='arduino_sketch'/>
 ## Sensor Nodes
 The software developed for the sensor nodes is an arduino sketch that utilises the RF24 libraries. The sketch runs a timer that will take a reading from an anlogue temperature sensor. The temperature reading will then be sent in a HTTP POST request to a configured server address and path.
+
 1. <a href="###Installation">Installation_arduino</a>
 1. <a href="###Configuration">Configuration_arduino</a>
-1. <a href="###Running">Compiling Running_arduino</a>
+1. <a href="###Running">Running_arduino</a>
+
 <a name='Installation_arduino'/>
 ### Installation
-Download the arduino node sketch from GitHub: https://github.com/rickii/SensorRF24/blob/master/arduino_node/arduino_node.ino
-Save it into a folder named the same as the folder.
-Open the sketch with your Arduino IDE.
+
+1. Download the Arduino node sketch from GitHub: https://github.com/rickii/SensorRF24/blob/master/arduino_node/arduino_node.ino
+2. Save it into a folder named the same as the folder.
+3. Open the sketch with your Arduino IDE.
 	
 <a name='Configuration_arduino'/>
 ### Configuration
+
 1. Set the connected CE and CSN pins for the nRF24
 2. Set an IP Address for this node in the same subnet as the master node
 3. Set the IP Address of the lightweight HTTP server that accepts the POST requests.
@@ -34,6 +34,7 @@ Open the sketch with your Arduino IDE.
 
 <a name='Running_arduino'/>
 ### Running
+
 Upload the sketch to the arduino. 
 
 Use the Arduino serial port monitor to view the output from the arduino. 
@@ -48,16 +49,18 @@ The master node program is based on an example program provided by the developer
  
 1. <a href="###Installation">Installation_master</a>
 1. <a href="###Configuration">Configuration_master</a>
-1. <a href="###Running">Compiling Running_master</a>
+1. <a href="###Running">Running_master</a>
 
 <a name='Installation_master'/>
 ### Installation
+
 Download the master node from GitHub: https://github.com/rickii/SensorRF24/tree/master/master_node
 
 Place in a folder on the Raspberry Pi.
 
 <a name='Configuration_master'/>
 ### Configuration
+
 The default IP address for the master node is 10.10.2.2. 
 This can be changed by editing the master_bode.cpp file.
 Note: this IP address must be ina different subnet to the physical network interface on the Raspberry Pi.
@@ -70,13 +73,14 @@ The program needs compiling by running this command:
 
 <a name='Running_master'/>
 ### Running
+
 To run the program use the command:
 
 ````
 	sudo .\master_node
 ````
 
-If leave the program running in the background run the command:
+To leave the program running in the background run the command:
 
 ````
 	nohup sudo .\master_node&
@@ -93,15 +97,15 @@ The lightweight HTTP server is a node.js application. It uses the express plugin
 The application is designed to accept POST requests from the Arduino node and from the Raspberry Pi master node.
 It takes the POST requests from the master and nodes and uploads the data to a cloud service called ThingSpeak. See the section on [ThingSpeak](#thing_speak) for details necessary to configure this service.
 
-The application also accepts GET requests from a user and returns a map of all the nodes in the network showing their relationship to each other along with their currently configured adress.
+The application also accepts GET requests from a user and returns a map of all the nodes in the network showing their relationship to each other along with their currently configured address.
 
 
-Output from the HTTP Server showing the master and two child nodes.
+**Output from the HTTP Server showing the master and two child nodes**
 <a href="images/NetworkMap.png">[[images/NetworkMap.png]]</a>
 
 1. <a href="###Installation">Installation_node_express</a>
 1. <a href="###Configuration">Configuration_node_express</a>
-1. <a href="###Running">Compiling Running_node_express</a>
+1. <a href="###Running">Running_node_express</a>
 
 <a name='Installation_node_express'/>
 ### Installation
@@ -111,21 +115,45 @@ Download the node/express application from GitHub: https://github.com/rickii/Sen
 Place the the files and folder in a folder on the Raspberry Pi.
 
 The application uses a set of plugins that need to be installed using the *NPM* plugin manager.
-To install the plugins, from withing the folder created with the index.js and package.json files run the command:
+To install the plugins, from within the folder created with the index.js and package.json files run the command:
 ````
 	npm install
 ````
 
-This will read the list of packages that are needed from within the package.json file.
+This will read the list of packages from the package.json file and install them into the current folder.
 
-<a name='Configuration'/>
+<a name='Configuration_node_express'/>
 ### Configuration
-<a name='thing_node_express'/>
-## Cloud Service
+
+The HTTP server is configured to listen on port 3000. This can be changed within the index.js file if necessary.
+
+The other configuration for the HTTP server is to set the API Keys for the channels within the ThingSpeak cloud service.
+
+If you do not plan on using the ThingSpeak cloud service then no other configuration is necessary.
+Refer to the ThingSpeak [configuration]() section for details.
+
 <a name='Running_node_express'/>
-
-
 ### Running
+
+
+To run the HTTP server use the command:
+
+````
+	sudo node .\index.js
+````
+
+To leave the program running in the background run the command:
+
+````
+	nohup sudo .\index.js&
+````
+
+The `nohup` will allow the program to continue to run after disconnecting from the shell session, and `&` tells the program to run in the background.
+Take note of the process ID reported after running the command so you can use it to kill the process later.
+
+<a name='thing_speak'/>
+## Thing Speak
+
 <a name='plugins'/>
 ## Visualization Plugins
 
