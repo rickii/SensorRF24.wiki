@@ -2,25 +2,33 @@ The aim of this project is to create an end-to-end demonstration of a wireless s
 
 The wireless sensor network allows the sensor data to be sent to a master base node. In the case of this project the sensor data is uploaded to a cloud service with custom plugins used to visualize the sensor data.
 
+**Map of Sensor Nodes**
+<a href="images/FullMap.png">[[images/FullMap.png]]</a>
+
+**Custom Visualization Plugins**
+<a href="images/SensorData.png">[[images/SensorData.png]]</a>
+
 # Introduction
 
-This wiki describes the various setups in the use of the nRF24 module for both the Arduino and The Raspberry Pi.This project is based on the library's and examples at tmrh20. see http://tmrh20.github.io
+The project is heavily dependent on open source libraries that have been developed for the nRF24L01+ radio modules. The project that developed these libraries is available at: http://tmrh20.github.io/RF24/index.html
 
-The audience for this wiki is aimed at the intermediate to advance designer as there is quite a bit of assumed knowledge of hardware, networks and web design. It doesn't provide intricate descritptions of the setups but aims to have enough information to successfully replicate this system.
+The documentation available in this wiki describes all of the components that make up the this demonstration project.
 
-This documentation is specific to these projects at this repository and is complimentary to the documentation found on the tmrh20 site. Some of the documentation on the tmrh20 site appears here and is presented as a convenience for the reader. 
+This documentation in the wiki is specific to the demonstration project project at this repository. For other scenarios and possibilities of the nRF24L01+ radio modules you should refer to the documentation found on the [TMRh20](http://tmrh20.github.io/RF24/index.html) site.
 
-The project is created exclusively for the use of sensors connected to a RF24 network so that the data is transmitted back to a base which is then processed.
+Only analogue sensors were used in this project. Serial type sensors is possible however each of these sensors require a specific approach to the code and is beyond the scope of this project.
 
-The sensors presented here are analogue in nature which allows a generic approach. Serial type sensors is possible however each of these sensors require a specific approach to the code and is beyond the scope of this project. This approach also helps to isolate the methods so as to focus on the target goal of the system.
+# Overview of Demonstration System
 
-# overview of the system.
+The demonstration system uses a Raspberry Pi as a "base station", each sensor node consists of an Arduino Micro with a analogue temperature sensor.
 
-As mentioned, he system is specific in nature apart from the analogue sensors although the connections described are the same.
+The Raspberry Pi and Arduino Micro's are connected wirelessly via the nRF24 radio modules in a tree topology network. 
 
-The RPi is used as a "base station" for the arduino micros which processes the sensor data. The sensor data is produced by the Arduino for the selected sensor. The RPi and the Arduino are networked wirelessly together via the nRF24 radio module. The networking software used is described in the following descriptions but is basically an ethernet TCIP connection that requires OSI layers which is made up from the libraries described below.
+The NRF24 libraries allow a TCP/IP network between each of the nodes and base station.
 
-The RPi also connects to the internet to transport the data to a web server which it can then be displayed from anywhere using your web browser.
-To achieve the connections, the RPi runs the gateway software and a node script which retives data and then posts it to the web.   
+The Raspberry Pi runs a lightweight HTTP server to collect data from the sensor nodes and upload it to a cloud service.
 
+Plugins have been developed for the cloud service to allow for visualization of the sensor data.
+
+**Diagram showing the components of the system**
 <a href="images/Overview.png">[[images/Overview.png]]</a>

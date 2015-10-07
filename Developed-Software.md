@@ -68,7 +68,7 @@ Note: this IP address must be in a different subnet to the physical network inte
 The program needs compiling by running this command:
 
 ````console
-	sudo .\ make
+	sudo ./make
 ````
 
 <a name='Running_master'/>
@@ -77,13 +77,13 @@ The program needs compiling by running this command:
 To run the program use the command:
 
 ````console
-	sudo .\master_node
+	sudo ./master_node
 ````
 
 To leave the program running in the background run the command:
 
 ````console
-	nohup sudo .\master_node&
+	nohup sudo ./master_node&
 ````
 
 The `nohup` will allow the program to continue to run after disconnecting from the shell session, and `&` tells the program to run in the background.
@@ -139,13 +139,13 @@ Refer to the ThingSpeak [configuration]() section for details.
 To run the HTTP server use the command:
 
 ````console
-	sudo node .\index.js
+	sudo node ./index.js
 ````
 
 To leave the program running in the background run the command:
 
 ````console
-	nohup sudo .\index.js&
+	nohup sudo ./index.js&
 ````
 
 The `nohup` will allow the program to continue to run after disconnecting from the shell session, and `&` tells the program to run in the background.
@@ -224,6 +224,8 @@ Refer to the [instructions](https://thingspeak.com/docs/plugins) provided by Thi
 All of the code for the plugins are available on GitHub: https://github.com/rickii/SensorRF24/tree/master/thingspeak_plugins
 
 Each plugin consists of a HTML CSS and JavaScript file that needs to be loaded into the ThingSpeak account following the ThingSpeak provided instructions.
+
+The plugins use the [Google Charts](https://developers.google.com/chart/) library.
 
 ###Configuration
 There is no configuration necessary. The plugins are hard coded to work with the data in the format as uploaded to ThingSpeak by node.js application.

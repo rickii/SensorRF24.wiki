@@ -3,7 +3,6 @@
 **Introduction**
 
 * [[What is this project?|What-is-this-project]]
-* [[Why was it developed?|Why]]
 
 **Getting Started**
 
