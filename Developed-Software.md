@@ -170,6 +170,7 @@ The service also allows for custom plugins to be developed to provide custom vis
 ~~~~javascript
 {_id: xx, apiKey: 'API_Key_from_ThingSpeak'}
 ````
+
 	The _id is the node id of the sensor node which is always the last octet of the node's IP Address.
 
 
