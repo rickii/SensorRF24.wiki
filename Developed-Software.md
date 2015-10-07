@@ -175,6 +175,7 @@ The service also allows for custom plugins to be developed to provide custom vis
 3. Create a channel on ThingSpeak for the sensor network map with a minimum of 2 fields.
 	* Field 1: Master Node
 	* Field 2: ChildNode 1-6
+	
  Add more fields dependent on the number of sensor nodes. The max being 44 nodes due to a restriction on the length of the data in each field of 400 characters set by ThingSpeak.
 	
 4. Take the api key from the newly created network map ThingSpeak channel and set it in the index.js from the HTTP server as:
