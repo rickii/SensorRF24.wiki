@@ -7,9 +7,21 @@
 
 <a name='Background'/>
 # Background
-The sofware was developed based on the tmrh20 nRF24 libraries and examples. The examples were modified to suit our particular needs which can be accessed on the main project page. In addition to the tmrh20 software http transmission was accomplished 
+This project has developed an end-to-end demonstration of a sensor network.
+The developed software includes:
 
-	
+- Arduino sketch for the sensoror nodes
+- [C++ program for the master node](#master_node)
+- Node/Express application that provides a lightweight HTTP server
+- JavaScript plugins for dislaying sensor data
+
+The arduino sketch utilises the RF24 libraries 
+
+<a name='master_node'/>
+## Master Node C++ Program
+
+Here is the details
+
 <a name='Installation'/>
 # Installation
 	
