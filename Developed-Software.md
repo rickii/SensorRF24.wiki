@@ -202,8 +202,7 @@ Link to live view of these plugins in action:
 The plugins developed are:
 
 
-**Temperature Gauge**
-<a href="images/TempGauge.png">[[images/TempGauge.png]]</a>
+**Temperature Gauge**<a href="images/TempGauge.png">[[images/TempGauge.png]]</a>
 
 **Data Table to show last 10 sensor updates**
 <a href="images/SensorDataTable.png">[[images/SensorDataTable.png]]</a>
