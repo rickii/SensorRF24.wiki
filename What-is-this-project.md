@@ -18,6 +18,15 @@ This documentation in the wiki is specific to the demonstration project project 
 
 Only analogue sensors were used in this project. Serial type sensors is possible however each of these sensors require a specific approach to the code and is beyond the scope of this project.
 
+**Live Data from the demonstration system**
+- [Sensor Node 1 in The Netherlands](https://thingspeak.com/channels/57797)
+- [Sensor Node 2 in The Netherlands](https://thingspeak.com/channels/58070)
+- [Map of Sensor Network in The Netherlands](https://thingspeak.com/channels/58102)
+
+- [Sensor Node 1 in Australia](https://thingspeak.com/channels/57907)
+- [Sensor Node 2 in Australia](https://thingspeak.com/channels/59185)
+- [Map of Sensor Network in Australia](https://thingspeak.com/channels/59033)
+
 # Overview of Demonstration System
 
 The demonstration system uses a Raspberry Pi as a "base station", each sensor node consists of an Arduino Micro with a analogue temperature sensor.

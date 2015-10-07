@@ -4,15 +4,11 @@
 
 * [[What is this project?|What-is-this-project]]
 
-**Getting Started**
+**Project Components**
 
 * [[Hardware Setup]]
 * [[Prerequisites]]
 * [[Developed Software]]
-
-**Demonstration**
-
-* [[The demo system]]
 
 **Troubleshooting**
 
