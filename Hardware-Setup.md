@@ -33,10 +33,10 @@ The assumption is that the Raspberry Pi is running the latest version of the Ras
 
 The latest updates for Raspbian can be installed by:
 
-```
-	sudo apt-get update
-	sudo apt-get upgrade
-```
+````console
+sudo apt-get update
+sudo apt-get upgrade
+````
 <a name='Sensors'/>
 # Sensors
 

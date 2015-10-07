@@ -186,3 +186,42 @@ The service also allows for custom plugins to be developed to provide custom vis
 
 <a name='plugins'/>
 ## Visualization Plugins
+
+The ThingSpeak cloud service allows a user to visualize a single field of data in some basic pre built visualizations.
+
+**Prebuilt Graph Visualization**
+<a href="images/TempGraph.png">[[images/TempGraph.png]]</a>
+
+In order for this demonstration project to show some more complex visualizations a set of custom plugins were developed for use within ThingSpeak.
+
+Link to live view of these plugins in action: 
+	https://thingspeak.com/channels/57797
+	https://thingspeak.com/channels/58102
+
+The plugins developed are:
+
+**Temperature Gauge**
+<a href="images/TempGauge.png">[[images/TempGauge.png]]</a>
+
+**Data Table to show last 10 sensor updates**
+<a href="images/SensorDataTable.png">[[images/SensorDataTable.png]]</a>
+
+**Location Map to show the last position of sensor latitude and longitude**
+<a href="images/LocationMap.png">[[images/LocationMap.png]]</a>
+
+**A map of all the nodes in the network**
+<a href="images/NetworkMapSmall.png">[[images/NetworkMapSmall.png]]</a>
+
+**Data Table to of the last 10 network map updates**
+<a href="images/NetworkTable.png">[[images/NetworkTable.png]]</a>
+
+###Installation
+
+Refer to the [instructions](https://thingspeak.com/docs/plugins) provided by ThingSpeak to setup custom plugins.
+
+All of the code for the plugins are available on GitHub: https://github.com/rickii/SensorRF24/tree/master/thingspeak_plugins
+
+Each plugin consists of a HTML CSS and JavaScript file that needs to be loaded into the ThingSpeak account following the ThingSpeak provided instructions.
+
+###Configuration
+There is no configuration necessary. The plugins are hard coded to work with the data in the format as uploaded to ThingSpeak by node.js application.

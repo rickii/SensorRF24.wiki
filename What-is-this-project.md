@@ -1,6 +1,6 @@
-The aim of this project is to assess the possibilities and the performance of the nRF24 in terms of sending and receiving data from a range of sensors over a mesh network that maybe useful in an agricultural setting. 
+The aim of this project is to create an end-to-end demonstration of a wireless sensor network using Nordic nRF24L01+ 2.4GHz radio modules.
 
-The nRF24 network allows the sensor data to be sent to a base for analysis, in this case, the sensor data is sent to a web page on the thinkspeak web site for display. See the links on the main project page.
+The wireless sensor network allows the sensor data to be sent to a master base node. In the case of this project the sensor data is uploaded to a cloud service with custom plugins used to visualize the sensor data.
 
 # Introduction
 

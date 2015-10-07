@@ -32,9 +32,9 @@ The installer will prompt to install each of the libraries and build a RF24Gatew
 
 On the Raspberry Pi:
 ````console
-1. wget http://tmrh20.github.io/RF24Installer/RPi/install.sh  
-2. chmod +x install.sh  
-3. ./install.sh 
+wget http://tmrh20.github.io/RF24Installer/RPi/install.sh  
+chmod +x install.sh  
+./install.sh 
 ````
 ##### node.js
 Steps for installing node.js on Raspbian are reproduced from:
@@ -50,16 +50,16 @@ Next, we will install the latest version of node.js using apt-get.
 sudo apt-get install node
 ````
 	
-If everything went as expected, we can check the installed version of node.js by running node -v.  At the time of this writing, the latest stable version of node.js was v0.12.0.
+If everything went as expected, we can check the installed version of node.js by running node -v.  At the time of this writing, the latest stable version of node.js was v0.12.6.
 ````console
-	pi@raspberrypi ~ $ node -v
-	v0.12.6
+pi@raspberrypi ~ $ node -v
+v0.12.6
 ````
 
 ##### Curl
 The curl development library can be installed using the APT package tool.
 ````console
-	apt-get install libcurl4-openssl-dev
+apt-get install libcurl4-openssl-dev
 ````
 
 <a name='Arduino'/>
