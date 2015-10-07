@@ -67,7 +67,7 @@ Note: this IP address must be in a different subnet to the physical network inte
 
 The program needs compiling by running this command:
 
-````
+````console
 	sudo .\ make
 ````
 
@@ -76,13 +76,13 @@ The program needs compiling by running this command:
 
 To run the program use the command:
 
-````
+````console
 	sudo .\master_node
 ````
 
 To leave the program running in the background run the command:
 
-````
+````console
 	nohup sudo .\master_node&
 ````
 
@@ -116,7 +116,7 @@ Place the the files and folder in a folder on the Raspberry Pi.
 
 The application uses a set of plugins that need to be installed using the *NPM* plugin manager.
 To install the plugins, from within the folder created with the index.js and package.json files run the command:
-````
+````console
 	npm install
 ````
 
@@ -138,13 +138,13 @@ Refer to the ThingSpeak [configuration]() section for details.
 
 To run the HTTP server use the command:
 
-````
+````console
 	sudo node .\index.js
 ````
 
 To leave the program running in the background run the command:
 
-````
+````console
 	nohup sudo .\index.js&
 ````
 
@@ -164,23 +164,25 @@ The service also allows for custom plugins to be developed to provide custom vis
 	* Field 2: IP Address
 	* Field 3: Temperature
 	* Field 5: Mesh Address
-2. Take the api key from the newly created ThingSpeak channel and add it to the 'thingSpeakChannels' array in the index.js from the HTTP server as an object of the form:
+	
+2. Take the api key from the newly created ThingSpeak channel and add it to the 'thingSpeakChannels' array in the index.js for the HTTP server as an object of the form:
 
-~~~~javascript
-{_id: xx, apiKey: 'API_Key_from_ThingSpeak'}
-````
-
-The _id is the node id of the sensor node which is always the last octet of the node's IP Address.
+ ~~~~javascript
+ {_id: xx, apiKey: 'API_Key_from_ThingSpeak'}
+ ````
+ The _id is the node id of the sensor node which is always the last octet of the node's IP Address.
+ 
 3. Create a channel on ThingSpeak for the sensor network map with a minimum of 2 fields.
 	* Field 1: Master Node
 	* Field 2: ChildNode 1-6
+	
+ Add more fields dependent on the number of sensor nodes. The max being 44 nodes due to a restriction on the length of the data in each field of 400 characters set by ThingSpeak.
+	
+4. Take the api key from the newly created network map ThingSpeak channel and set it in the index.js for the HTTP server as:
 
-Add more fields dependent on the number of sensor nodes. The max being 44 nodes due to a restriction on the length of the data in each field of 400 characters set by ThingSpeak.
-4. Take the api key from the newly created network map ThingSpeak channel and set it in the index.js from the HTTP server as:
-
-````javascript
-thingSpeakNetworkApiKey = 'Network_Channel_API_Key_from_ThingSpeak';
-````
+ ````javascript
+ thingSpeakNetworkApiKey = 'Network_Channel_API_Key_from_ThingSpeak';
+ ````
 
 <a name='plugins'/>
 ## Visualization Plugins
