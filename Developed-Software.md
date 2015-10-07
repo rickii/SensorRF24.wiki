@@ -5,17 +5,17 @@ The developed software includes code for :
 
 - [Sensor Nodes](#arduino_sketch)
 - [Master Node](#master_node)
-- [HTTP Server](node_express)
-- [Cloud Service](thing_speak)
-- [Visualization Plugins](plugins)
+- [HTTP Server](#node_express)
+- [Cloud Service](#thing_speak)
+- [Visualization Plugins](#plugins)
 
 <a name='arduino_sketch'/>
 ## Sensor Nodes
-The software developed for the sensor nodes is an arduino sketch that utilises the RF24 libraries. The sketch runs a timer that will take a reading from an anlogue temperature sensor. The temperature reading will then be sent in a HTTP POST request to a configured server address and path.
+The software developed for the sensor nodes is an arduino sketch that utilises the RF24 libraries. The sketch runs a timer that will take a reading from an analogue temperature sensor. The temperature reading will then be sent in a HTTP POST request to a configured server address and path.
 
-1. <a href="###Installation">Installation_arduino</a>
-1. <a href="###Configuration">Configuration_arduino</a>
-1. <a href="###Running">Running_arduino</a>
+1. <a href="#Installation_arduino">Installation</a>
+1. <a href="#Configuration_arduino">Configuration</a>
+1. <a href="#Running_arduino">Running</a>
 
 <a name='Installation_arduino'/>
 ### Installation
@@ -47,9 +47,9 @@ The master node creates a virtual network interface on the Raspberry Pi that the
 
 The master node program is based on an example program provided by the developer of the RF24 libraries. 
  
-1. <a href="###Installation">Installation_master</a>
-1. <a href="###Configuration">Configuration_master</a>
-1. <a href="###Running">Running_master</a>
+1. <a href="#Installation_master">Installation</a>
+1. <a href="#Configuration_master">Configuration</a>
+1. <a href="#Running_master">Running</a>
 
 <a name='Installation_master'/>
 ### Installation
@@ -63,7 +63,7 @@ Place in a folder on the Raspberry Pi.
 
 The default IP address for the master node is 10.10.2.2. 
 This can be changed by editing the master_bode.cpp file.
-Note: this IP address must be ina different subnet to the physical network interface on the Raspberry Pi.
+Note: this IP address must be in a different subnet to the physical network interface on the Raspberry Pi.
 
 The program needs compiling by running this command:
 
@@ -103,9 +103,9 @@ The application also accepts GET requests from a user and returns a map of all t
 **Output from the HTTP Server showing the master and two child nodes**
 <a href="images/NetworkMap.png">[[images/NetworkMap.png]]</a>
 
-1. <a href="###Installation">Installation_node_express</a>
-1. <a href="###Configuration">Configuration_node_express</a>
-1. <a href="###Running">Running_node_express</a>
+1. <a href="#Installation_node_express">Installation</a>
+1. <a href="#Configuration_node_express">Configuration</a>
+1. <a href="#Running_node_express">Running</a>
 
 <a name='Installation_node_express'/>
 ### Installation
