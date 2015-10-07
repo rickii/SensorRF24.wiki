@@ -195,10 +195,12 @@ The ThingSpeak cloud service allows a user to visualize a single field of data i
 In order for this demonstration project to show some more complex visualizations a set of custom plugins were developed for use within ThingSpeak.
 
 Link to live view of these plugins in action: 
-	https://thingspeak.com/channels/57797
-	https://thingspeak.com/channels/58102
+
+- https://thingspeak.com/channels/57797
+- https://thingspeak.com/channels/58102
 
 The plugins developed are:
+
 
 **Temperature Gauge**
 <a href="images/TempGauge.png">[[images/TempGauge.png]]</a>
@@ -217,7 +219,7 @@ The plugins developed are:
 
 ###Installation
 
-Refer to the [instructions](https://thingspeak.com/docs/plugins) provided by ThingSpeak to setup custom plugins.
+Refer to the [instructions](https://thingspeak.com/docs/plugins) provided by ThingSpeak to add custom plugins.
 
 All of the code for the plugins are available on GitHub: https://github.com/rickii/SensorRF24/tree/master/thingspeak_plugins
 
