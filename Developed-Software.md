@@ -186,4 +186,3 @@ The service also allows for custom plugins to be developed to provide custom vis
 
 <a name='plugins'/>
 ## Visualization Plugins
-
