@@ -1,6 +1,6 @@
 The aim of this project is to create an end-to-end demonstration of a wireless sensor network using Nordic nRF24L01+ 2.4GHz radio modules.
 
-The wireless sensor network allows the sensor data to be sent to a master base node. In the case of this project the sensor data is uploaded to a cloud service with custom plugins used to visualize the sensor data.
+The wireless sensor network allows the sensor data to be sent to a master node. In the case of this project the sensor data is uploaded by the master node to a cloud service, with custom plugins used to visualize the sensor data.
 
 **Map of Sensor Nodes**
 <a href="images/FullMap.png">[[images/FullMap.png]]</a>
