@@ -17,5 +17,4 @@
 **Further Information**
 
 * [[Possible Improvements|Improvements]]
-* [[Sleeping Nodes]]
 * [[Other Sensors]]
