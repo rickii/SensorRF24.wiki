@@ -19,13 +19,13 @@ This documentation in the wiki is specific to the demonstration project project 
 Only analogue sensors were used in this project. Serial type sensors is possible however each of these sensors require a specific approach to the code and is beyond the scope of this project.
 
 **Live Data from the demonstration system**
-- [Sensor Node 1 in The Netherlands](https://thingspeak.com/channels/57797)
-- [Sensor Node 2 in The Netherlands](https://thingspeak.com/channels/58070)
-- [Map of Sensor Network in The Netherlands](https://thingspeak.com/channels/58102)
+- <a href="https://thingspeak.com/channels/57797">Sensor Node 1 in The Netherlands</a>
+- <a href="https://thingspeak.com/channels/58070">Sensor Node 2 in The Netherlands</a>
+- <a href="https://thingspeak.com/channels/58102">Map of Sensor Network in The Netherlands</a>
 
-- [Sensor Node 1 in Australia](https://thingspeak.com/channels/57907)
-- [Sensor Node 2 in Australia](https://thingspeak.com/channels/59185)
-- [Map of Sensor Network in Australia](https://thingspeak.com/channels/59033)
+- <a href="https://thingspeak.com/channels/57907">Sensor Node 1 in Australia</a>
+- <a href="https://thingspeak.com/channels/59185">Sensor Node 2 in Australia</a>
+- <a href="https://thingspeak.com/channels/59033">Map of Sensor Network in Australia</a>
 
 # Overview of Demonstration System
 
