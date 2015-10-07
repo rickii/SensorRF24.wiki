@@ -7,8 +7,8 @@
 
 **Getting Started**
 
-* [[Hardware]]
-* [[Libraries]]
+* [[Hardware Setup]]
+* [[Prerequisites]]
 * [[Software]]
 
 **Demonstration**
