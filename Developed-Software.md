@@ -235,4 +235,4 @@ Each plugin consists of a HTML CSS and JavaScript file that needs to be loaded i
 The plugins use the [Google Charts](https://developers.google.com/chart/) library.
 
 ###Configuration
-There is no configuration necessary. The plugins are hard coded to work with the data in the format as uploaded to ThingSpeak by node.js application.
+There is no configuration necessary. The plugins are hard coded to work with the data in the format as uploaded to ThingSpeak by the node.js application.
