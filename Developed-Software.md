@@ -32,6 +32,13 @@ The software developed for the sensor nodes is an arduino sketch that utilises t
 3. Set the IP Address of the lightweight HTTP server that accepts the POST requests.
 4. Set the update interval
 
+A edit should be made to a header file of one of the RF24 libraries. This edit will disable a feature within the library that can be used to send non TCP packets over the RF24 radio module. In this project this feature is not needed and disabling it will reduce the memory needed by the sketch on the Arduino.
+
+Follow these steps to disable the unneeded feature.
+1. Open the RF24Network library folder
+2. Edit the RF24Network_config.h file
+3. Un-comment #define DISABLE_USER_PAYLOADS
+
 <a name='Running_arduino'/>
 ### Running
 
