@@ -1,4 +1,3 @@
-## Other Sensors
 
 # I2C Sensors
 
@@ -17,7 +16,7 @@ In the case of this sensor, an Arduino UNO was used which requires that the sket
 
 There are a number of I2C sensors available, however although these use the same protolcol it would be dificult to take a generic aproach due to the requirements of each sensor. 
 
-# analogue Sensors
+# Analogue Sensors
 
 For this project, the main focus was on the analogue temperature sensor listed as the Arduino_Node on https://github.com/rickii/SensorRF24. The Analogue sensors are effectively generic with a few adjustments to the code, any type of voltage driven sensor can be applied such as voltage monitoring as an example. there is one note thought, the voltage range must remain within the zero to 5Volt range. External circuitry would need to be used to achieve this outcome. A search on voltage dividers would provide information on a simple application. 
 
@@ -25,7 +24,7 @@ Another note on Temerature sensors, whilst we choose to use an MCP9701 temperatu
 
 Other analogue sensors include pressure, light and gas as an example will require a knowledge of the electrical characteristics of the device as explained earlier.    
 
-# digital Sensors
+# Digital Sensors
 
 Digital sensors relatively simple to incorporate and are normally associated with alarm systems such as switching ciruits. They are generally associated with with a threashold. These can be implimented within the arduino sketch using an analogue sensor or as a unit such as a proximity sensor.  
 
