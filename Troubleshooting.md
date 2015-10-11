@@ -13,6 +13,8 @@ Check the radio pins in the source code and general connections
 -RPi - radio(22,0)
 -Arduino  - radio(7,8) or radio(9,10)
 
+Check that the RPI is set to master address 0 and the adruino is set to >0 (they must be unique)
+
 #Debugging
 
 To debug the node.js application uncomment the `console.log` lines.
