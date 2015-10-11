@@ -1,8 +1,8 @@
-#Some Gotcha's 
+#Firstly Some Gotcha's 
 - Make sure you wiring is in sync with your software. There is no standard pin assignments to radio(X,X), just common ones.
 - Make sure your node assignment is unique, each node should have a unique IP address.
 - Make sure the master node and all sensor nodes have an IP address in the same subnet.
-- Use of external power can sometimes be a source of communication problem. If your devices use less than 100mA, then use the on board power. If you must use external power, then try tying the ground of the external power supply to the boards ground pin. You can also make use of a capacitor for filtering.
+- Use of external power can sometimes be a source of communication problems. If your devices use less than 100mA, then use the on board power. If you must use external power, then try tying the ground of the external power supply to the boards ground pin. You can also make use of a capacitor for filtering. A search on the internet should provide you with the neccessry details.
 - Try to keep the nRF24 in line of sight and within range whilst testing. You may effectively be working in a Faraday cage (like my steel shed).
 
 #Problems
@@ -25,3 +25,5 @@ You can run a example gateway program provided by the developer of the RF24 libr
 ````console
 rf24libs/RF24Gateway/examples/ncurses/RF24Gateway_ncurses
 ````
+
+Debuging the Arduino involves using the serial monitor ensuring that the correct data is generated and posted. Care should be taken not to exceed memory resources.
