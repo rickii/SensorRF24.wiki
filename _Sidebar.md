@@ -12,7 +12,7 @@
 
 **Troubleshooting**
 
-* [[Troubleshooting Steps|Troubleshooting]]
+* [[Troubleshooting]]
 
 **Further Information**
 
